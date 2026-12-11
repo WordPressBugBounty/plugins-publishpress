@@ -5,8 +5,8 @@ Author URI: https://publishpress.com
 Tags: editorial calendar, marketing calendar, kanban board, content overview, marketing
 Requires at least: 5.5
 Requires PHP: 8.2
-Tested up to: 7.1
-Stable tag: 4.9.0
+Tested up to: 7.2
+Stable tag: 4.9.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
